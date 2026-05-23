@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+    </filter>
+  </defs>
+  <!-- Alt bölüm: görselin alt kısmı kesilmesin -->
+  <rect x="0" y="248" width="560" height="272" fill="#fff" />
+  <!-- Üst: organik bulut kenarı -->
+  <path
+    fill="#fff"
+    filter="url(#soft)"
+    d="M280 48
+       C395 30 530 88 548 178
+       C560 228 515 268 400 285
+       C285 302 95 278 42 210
+       C8 165 20 110 70 72
+       C130 38 210 42 280 48
+       L280 255
+       C360 248 470 242 560 248
+       L560 248 L0 248
+       C90 242 200 250 280 255
+       Z"
+  />
+</svg>
